@@ -1,0 +1,17 @@
+# 1. Heavy Data & ML Models (DO NOT PUSH)
+chroma_db/
+datasets/
+models/
+
+# 2. Python Caches
+__pycache__/
+*.pyc
+*.pyo
+
+# 3. Virtual Environments (if you have one)
+venv/
+env/
+
+# 4. IDE Settings (PyCharm / VS Code)
+.idea/
+.vscode/
